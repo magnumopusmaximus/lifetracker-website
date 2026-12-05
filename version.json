@@ -1,0 +1,31 @@
+{
+  "build": 101,
+  "version": "1.6.1",
+  "force": false,
+  "notes": {
+    "de": [
+      "Wochenplaner: lange Aufgaben werden ganz angezeigt",
+      "Abhängigkeiten: Monatswert startet jeden Monat bei 0",
+      "Aufgabe hinzufügen auch bei offener Tastatur",
+      "Viele kleine Verbesserungen"
+    ],
+    "en": [
+      "Weekly planner: long tasks are shown in full",
+      "Addictions: monthly score starts at 0 each month",
+      "Add tasks even with the keyboard open",
+      "Lots of small improvements"
+    ],
+    "ru": [
+      "Планер недели: длинные задачи показаны полностью",
+      "Зависимости: месячный результат с нуля каждый месяц",
+      "Добавление задач при открытой клавиатуре",
+      "Много мелких улучшений"
+    ],
+    "es": [
+      "Planificador: las tareas largas se ven completas",
+      "Adicciones: la puntuación mensual empieza en 0 cada mes",
+      "Añade tareas con el teclado abierto",
+      "Muchas pequeñas mejoras"
+    ]
+  }
+}
